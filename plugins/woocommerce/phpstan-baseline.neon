@@ -93031,7 +93031,19 @@ parameters:
 			path: src/Internal/PushNotifications/DataStores/PushTokensDataStore.php
 
 		-
+			message: '#^Cannot access offset mixed on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 2
+			path: src/Internal/PushNotifications/DataStores/PushTokensDataStore.php
+
+		-
 			message: '#^Method Automattic\\WooCommerce\\Internal\\PushNotifications\\DataStores\\PushTokensDataStore\:\:create\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Internal/PushNotifications/DataStores/PushTokensDataStore.php
+
+		-
+			message: '#^Method Automattic\\WooCommerce\\Internal\\PushNotifications\\DataStores\\PushTokensDataStore\:\:delete\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
 			path: src/Internal/PushNotifications/DataStores/PushTokensDataStore.php
@@ -93061,19 +93073,25 @@ parameters:
 			path: src/Internal/PushNotifications/DataStores/PushTokensDataStore.php
 
 		-
-			message: '#^Parameter \#1 \$postarr of function wp_insert_post expects array\{ID\?\: int, post_author\?\: int, post_date\?\: string, post_date_gmt\?\: string, post_content\?\: string, post_content_filtered\?\: string, post_title\?\: string, post_excerpt\?\: string, \.\.\.\}, array\{post_author\: int\|null, post_type\: ''push_token'', post_status\: ''private'', meta_input\: array\{platform\: string\|null, token\: string\|null, device_uuid\?\: string, origin\: string\|null\}\} given\.$#'
+			message: '#^Parameter \#1 \$post_id of function wp_delete_post expects int, int\|null given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/Internal/PushNotifications/DataStores/PushTokensDataStore.php
 
 		-
-			message: '#^Parameter \#1 \$postarr of function wp_update_post expects array\{ID\?\: int, post_author\?\: int, post_date\?\: string, post_date_gmt\?\: string, post_content\?\: string, post_content_filtered\?\: string, post_title\?\: string, post_excerpt\?\: string, \.\.\.\}, array\{ID\: int\|null, post_author\: int\|null, post_type\: ''push_token'', post_status\: ''private'', meta_input\: array\{platform\: string\|null, token\: string\|null, device_uuid\?\: string, origin\: string\|null\}\} given\.$#'
+			message: '#^Parameter \#1 \$postarr of function wp_insert_post expects array\{ID\?\: int, post_author\?\: int, post_date\?\: string, post_date_gmt\?\: string, post_content\?\: string, post_content_filtered\?\: string, post_title\?\: string, post_excerpt\?\: string, \.\.\.\}, array\{post_author\: int\|null, post_type\: ''wc_push_token'', post_status\: ''private'', meta_input\: array\} given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/Internal/PushNotifications/DataStores/PushTokensDataStore.php
 
 		-
-			message: '#^Parameter \#2 \$array of function array_map expects array, mixed given\.$#'
+			message: '#^Parameter \#1 \$postarr of function wp_update_post expects array\{ID\?\: int, post_author\?\: int, post_date\?\: string, post_date_gmt\?\: string, post_content\?\: string, post_content_filtered\?\: string, post_title\?\: string, post_excerpt\?\: string, \.\.\.\}, array\{ID\: int\|null, post_author\: int\|null, post_type\: ''wc_push_token'', post_status\: ''private'', meta_input\: array\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Internal/PushNotifications/DataStores/PushTokensDataStore.php
+
+		-
+			message: '#^Parameter \#2 \$array of function array_map expects array, array\|false given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/Internal/PushNotifications/DataStores/PushTokensDataStore.php
