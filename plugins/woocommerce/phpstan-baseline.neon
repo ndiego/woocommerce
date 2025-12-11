@@ -93025,12 +93025,6 @@ parameters:
 			path: src/Internal/ProductImage/MatchImageBySKU.php
 
 		-
-			message: '#^Cannot call method error\(\) on mixed\.$#'
-			identifier: method.nonObject
-			count: 1
-			path: src/Internal/PushNotifications/PushNotifications.php
-
-		-
 			message: '#^@param WC_Abstract_Order \$order does not accept actual type of parameter\: WC_Abstract_Order\|true\.$#'
 			identifier: parameter.phpDocType
 			count: 3
