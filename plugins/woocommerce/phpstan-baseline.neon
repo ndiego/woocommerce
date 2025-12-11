@@ -102649,18 +102649,6 @@ parameters:
 			path: src/StoreApi/Utilities/CartController.php
 
 		-
-			message: '#^Cannot access offset ''package_id'' on mixed\.$#'
-			identifier: offsetAccess.nonOffsetAccessible
-			count: 2
-			path: src/StoreApi/Utilities/CartController.php
-
-		-
-			message: '#^Cannot access offset ''package_name'' on mixed\.$#'
-			identifier: offsetAccess.nonOffsetAccessible
-			count: 2
-			path: src/StoreApi/Utilities/CartController.php
-
-		-
 			message: '#^Cannot access offset int\|string on mixed\.$#'
 			identifier: offsetAccess.nonOffsetAccessible
 			count: 1
@@ -102842,12 +102830,6 @@ parameters:
 
 		-
 			message: '#^Parameter \#1 \$order_object of method Automattic\\WooCommerce\\StoreApi\\Utilities\\CartController\:\:is_valid_draft_order\(\) expects WC_Order, bool\|WC_Order\|WC_Order_Refund given\.$#'
-			identifier: argument.type
-			count: 1
-			path: src/StoreApi/Utilities/CartController.php
-
-		-
-			message: '#^Parameter \#1 \$package of method Automattic\\WooCommerce\\StoreApi\\Utilities\\CartController\:\:get_package_name\(\) expects array, mixed given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/StoreApi/Utilities/CartController.php
